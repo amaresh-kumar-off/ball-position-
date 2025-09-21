@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+position: relative;
+    
+
+}
+
+
+#box{
+height: 200px;
+width: 200px;
+color: transparent;
+position: absolute;
+background-image: url(https://www.pngall.com/wp-content/uploads/5/Ball-PNG-Download-Image.png);
+ 
+ background-size: cover;
+ 
+ border-radius: 50%;
+box-shadow: 20px 20px 30px 5px black;
+
+}
+#btn{
+position: absolute;
+padding: 10px 20px ;
+background-color: beige;
+border-radius: 20px;
+border: none;
+background-color: blue;
+color: white;
+    
+}
+
+#btn:active{
+      transform: scale(0.8);
+
+}
+
+#box{
+    transition: 0.6s;
+}
+
+
+
+/* ========================================= 
